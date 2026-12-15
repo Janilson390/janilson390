@@ -1,5 +1,7 @@
-## Hi there 👋
+## Olá! Me chamo Janilson 👋
+Profissional de TI com mais de 15 anos de experiência em desenvolvimento de sistemas e administração de bancos de dados, com foco em SQL Server, Oracle, C# e .NET.
 
+Atualmente, direciono minha carreira para Engenharia de Dados, aprofundando meus conhecimentos em Python, AWS, Apache Airflow, Databricks e construção de pipelines de dados. Sempre em busca de novos desafios, aprendizado contínuo e soluções eficientes.
 <!--
 **Janilson390/janilson390** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
